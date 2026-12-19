@@ -1,6 +1,6 @@
 # Hi, I'm Oumar Laouan Brem Boundi
 
-I am a fourth-year Honours Statistics student with a minor in Computer Science at the University of Ottawa, interested in data science, machine learning and reproducible statistical analysis.
+I am a fourth-year Honours Statistics student with a minor in Computer Science at the University of Ottawa, interested in data science, machine learning.
 
 ## Featured projects
 
